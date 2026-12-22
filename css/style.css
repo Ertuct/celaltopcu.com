@@ -286,6 +286,7 @@ html.theme-light .theme-toggle .icon-moon { display: block; }
   height: auto;
   aspect-ratio: 1;
   object-fit: cover;
+  object-position: center top;
   border: 1px solid var(--rule);
   border-radius: 2px;
   filter: saturate(0.92);
